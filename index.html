@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>CSS Sides Variations</title>
+</head>
+<style>
+  * {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .section {
+    margin-bottom: 40px;
+  }
+
+  .section h2 {
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .demo-box {
+    height: 60px;
+    background-color: #9575CD;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    text-align: center;
+    border: 2px solid #7E57C2;
+  }
+
+  /* Border-radius variations */
+  .radius-1 { border-radius: 4px 0px 0px 4px; } /* top-left, top-right, bottom-right, bottom-left */
+  .radius-2 { border-radius: 0px 4px 4px 0px; } /* right side rounded */
+  .radius-3 { border-radius: 4px 4px 0px 0px; } /* top side rounded */
+  .radius-4 { border-radius: 0px 0px 4px 4px; } /* bottom side rounded */
+  .radius-5 { border-radius: 4px 0px 4px 0px; } /* diagonal corners */
+  .radius-6 { border-radius: 0px 4px 0px 4px; } /* opposite diagonal */
+  .radius-7 { border-radius: 8px 4px 2px 6px; } /* all different */
+  .radius-8 { border-radius: 50% 0px 50% 0px; } /* pill-like ends */
+
+  /* Margin variations */
+  .margin-1 { margin: 4px 0px 0px 4px; } /* top, right, bottom, left */
+  .margin-2 { margin: 0px 4px 4px 0px; } /* right and bottom */
+  .margin-3 { margin: 4px 4px 0px 0px; } /* top and right */
+  .margin-4 { margin: 0px 0px 4px 4px; } /* bottom and left */
+  .margin-5 { margin: 8px 0px 0px 0px; } /* top only */
+  .margin-6 { margin: 0px 8px 0px 0px; } /* right only */
+  .margin-7 { margin: 0px 0px 8px 0px; } /* bottom only */
+  .margin-8 { margin: 0px 0px 0px 8px; } /* left only */
+
+  /* Padding variations */
+  .padding-1 { padding: 4px 0px 0px 4px; } /* top, right, bottom, left */
+  .padding-2 { padding: 0px 4px 4px 0px; } /* right and bottom */
+  .padding-3 { padding: 4px 4px 0px 0px; } /* top and right */
+  .padding-4 { padding: 0px 0px 4px 4px; } /* bottom and left */
+  .padding-5 { padding: 8px 0px 0px 0px; } /* top only */
+  .padding-6 { padding: 0px 8px 0px 0px; } /* right only */
+  .padding-7 { padding: 0px 0px 8px 0px; } /* bottom only */
+  .padding-8 { padding: 0px 0px 0px 8px; } /* left only */
+
+  /* Combined examples */
+  .combined-1 { 
+    border-radius: 8px 0px 0px 8px; 
+    margin: 8px 0px 0px 8px; 
+    padding: 8px 0px 0px 8px; 
+  }
+  .combined-2 { 
+    border-radius: 0px 8px 8px 0px; 
+    margin: 0px 8px 8px 0px; 
+    padding: 0px 8px 8px 0px; 
+  }
+  .combined-3 { 
+    border-radius: 8px 8px 0px 0px; 
+    margin: 8px 8px 0px 0px; 
+    padding: 8px 8px 0px 0px; 
+  }
+  .combined-4 { 
+    border-radius: 0px 0px 8px 8px; 
+    margin: 0px 0px 8px 8px; 
+    padding: 0px 0px 8px 8px; 
+  }
+
+  .label {
+    font-size: 10px;
+    font-weight: bold;
+    margin-top: 5px;
+    color: #666;
+  }
+
+  .code {
+    background-color: #f0f0f0;
+    padding: 2px 4px;
+    border-radius: 2px;
+    font-family: monospace;
+    font-size: 9px;
+    display: block;
+    margin-top: 3px;
+  }
+</style>
+
+<body>
+  <div class="container">
+    <h1 style="text-align: center; margin-bottom: 30px; color: #333;">CSS Border-radius, Margin, and Padding Variations</h1>
+    
+    <!-- Border-radius Section -->
+    <div class="section">
+      <h2>Border-radius Variations</h2>
+      <div class="grid">
+        <div>
+          <div class="demo-box radius-1">Left Side Rounded</div>
+          <div class="label">border-radius: 4px 0px 0px 4px;</div>
+        </div>
+        <div>
+          <div class="demo-box radius-2">Right Side Rounded</div>
+          <div class="label">border-radius: 0px 4px 4px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box radius-3">Top Side Rounded</div>
+          <div class="label">border-radius: 4px 4px 0px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box radius-4">Bottom Side Rounded</div>
+          <div class="label">border-radius: 0px 0px 4px 4px;</div>
+        </div>
+        <div>
+          <div class="demo-box radius-5">Diagonal 1</div>
+          <div class="label">border-radius: 4px 0px 4px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box radius-6">Diagonal 2</div>
+          <div class="label">border-radius: 0px 4px 0px 4px;</div>
+        </div>
+        <div>
+          <div class="demo-box radius-7">All Different</div>
+          <div class="label">border-radius: 8px 4px 2px 6px;</div>
+        </div>
+        <div>
+          <div class="demo-box radius-8">Pill Ends</div>
+          <div class="label">border-radius: 50% 0px 50% 0px;</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Margin Section -->
+    <div class="section">
+      <h2>Margin Variations</h2>
+      <div class="grid">
+        <div>
+          <div class="demo-box margin-1">Top & Left Margin</div>
+          <div class="label">margin: 4px 0px 0px 4px;</div>
+        </div>
+        <div>
+          <div class="demo-box margin-2">Right & Bottom Margin</div>
+          <div class="label">margin: 0px 4px 4px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box margin-3">Top & Right Margin</div>
+          <div class="label">margin: 4px 4px 0px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box margin-4">Bottom & Left Margin</div>
+          <div class="label">margin: 0px 0px 4px 4px;</div>
+        </div>
+        <div>
+          <div class="demo-box margin-5">Top Only</div>
+          <div class="label">margin: 8px 0px 0px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box margin-6">Right Only</div>
+          <div class="label">margin: 0px 8px 0px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box margin-7">Bottom Only</div>
+          <div class="label">margin: 0px 0px 8px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box margin-8">Left Only</div>
+          <div class="label">margin: 0px 0px 0px 8px;</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Padding Section -->
+    <div class="section">
+      <h2>Padding Variations</h2>
+      <div class="grid">
+        <div>
+          <div class="demo-box padding-1">Top & Left Padding</div>
+          <div class="label">padding: 4px 0px 0px 4px;</div>
+        </div>
+        <div>
+          <div class="demo-box padding-2">Right & Bottom Padding</div>
+          <div class="label">padding: 0px 4px 4px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box padding-3">Top & Right Padding</div>
+          <div class="label">padding: 4px 4px 0px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box padding-4">Bottom & Left Padding</div>
+          <div class="label">padding: 0px 0px 4px 4px;</div>
+        </div>
+        <div>
+          <div class="demo-box padding-5">Top Only</div>
+          <div class="label">padding: 8px 0px 0px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box padding-6">Right Only</div>
+          <div class="label">padding: 0px 8px 0px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box padding-7">Bottom Only</div>
+          <div class="label">padding: 0px 0px 8px 0px;</div>
+        </div>
+        <div>
+          <div class="demo-box padding-8">Left Only</div>
+          <div class="label">padding: 0px 0px 0px 8px;</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Combined Examples -->
+    <div class="section">
+      <h2>Combined Examples</h2>
+      <div class="grid">
+        <div>
+          <div class="demo-box combined-1">Left Side Combined</div>
+          <div class="label">
+            <span class="code">border-radius: 8px 0px 0px 8px;</span>
+            <span class="code">margin: 8px 0px 0px 8px;</span>
+            <span class="code">padding: 8px 0px 0px 8px;</span>
+          </div>
+        </div>
+        <div>
+          <div class="demo-box combined-2">Right Side Combined</div>
+          <div class="label">
+            <span class="code">border-radius: 0px 8px 8px 0px;</span>
+            <span class="code">margin: 0px 8px 8px 0px;</span>
+            <span class="code">padding: 0px 8px 8px 0px;</span>
+          </div>
+        </div>
+        <div>
+          <div class="demo-box combined-3">Top Side Combined</div>
+          <div class="label">
+            <span class="code">border-radius: 8px 8px 0px 0px;</span>
+            <span class="code">margin: 8px 8px 0px 0px;</span>
+            <span class="code">padding: 8px 8px 0px 0px;</span>
+          </div>
+        </div>
+        <div>
+          <div class="demo-box combined-4">Bottom Side Combined</div>
+          <div class="label">
+            <span class="code">border-radius: 0px 0px 8px 8px;</span>
+            <span class="code">margin: 0px 0px 8px 8px;</span>
+            <span class="code">padding: 0px 0px 8px 8px;</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top: 40px; padding: 20px; background-color: #e8eaf6; border-radius: 8px;">
+      <h3 style="color: #333; margin-bottom: 10px;">CSS Property Format Reminder:</h3>
+      <p style="font-family: monospace; color: #666;">
+        <strong>Border-radius:</strong> top-left, top-right, bottom-right, bottom-left<br>
+        <strong>Margin/Padding:</strong> top, right, bottom, left (clockwise from top)
+      </p>
+    </div>
+  </div>
+</body>
+</html>
